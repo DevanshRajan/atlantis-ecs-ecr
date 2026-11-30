@@ -61,6 +61,15 @@ module "ecr" {
   tags            = var.tags
 }
 
+module "ecr-1" {
+  source = "./modules/ecr"
+
+  repository_name = "cks-ecr"
+  tags            = var.tags
+}
+
+
+
 # ------------------------------------------------------------------------------
 # 5. AWS Secrets Manager Module
 # KEYWORDS:
