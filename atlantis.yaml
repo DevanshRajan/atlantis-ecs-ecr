@@ -15,3 +15,4 @@ projects:
     apply_requirements:
       - approved
       - mergeable
+      
