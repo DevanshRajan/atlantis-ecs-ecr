@@ -50,6 +50,11 @@ output "s3_backend_bucket_name" {
   value       = length(module.s3_backend) > 0 ? module.s3_backend[0].bucket_name : var.s3_backend_bucket_name
 }
 
+#output "dynamodb_table_name" {
+##  description = "Name of DynamoDB table managing state locking"
+#  value       = length(module.s3_backend) > 0 ? module.s3_backend[0].dynamodb_table_name : var.dynamodb_table_name
+#}
+
 output "dynamodb_table_name" {
   description = "Name of DynamoDB table managing state locking"
   value       = length(module.s3_backend) > 0 ? module.s3_backend[0].dynamodb_table_name : var.dynamodb_table_name
